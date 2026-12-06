@@ -2,8 +2,9 @@ import React from 'react';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders portfolio owner name and navigation links', () => {
   render(<App />);
-  const linkElement = screen.getByText(/UI Garden Component Library Showcase/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getAllByText(/Tanuj Mahey/i).length).toBeGreaterThan(0);
+  expect(screen.getByRole('link', { name: /Work/i })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /Skills/i })).toBeInTheDocument();
 });
