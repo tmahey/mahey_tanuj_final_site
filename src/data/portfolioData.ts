@@ -24,11 +24,11 @@ export interface ResourceItem {
 
 export const basicInfo = {
   name: 'Tanuj Mahey',
-  role: 'Full Stack Web Development Student at Red River College Polytechnic',
+  role: 'Full Stack Web Developer | Red River College Polytechnic',
   location: 'Winnipeg, Manitoba, Canada',
   email: 'tanujmahey7@gmail.com',
   github: 'https://github.com/tmahey',
-  bio: 'Full Stack Web Development student (Jan 2026 – Apr 2027) with 6 years of prior experience in educational technology and digital operations. Building accessible, tested, and containerized web applications.',
+  bio: 'Full-stack web developer trained at Red River College Polytechnic, building responsive frontend interfaces with React, TypeScript, and modern JavaScript (ES6+), alongside scalable backends using Python (Django, REST APIs, ORM), PHP, Ruby on Rails, PostgreSQL, and MySQL. Experienced with Git/Linux terminal workflows, OOP design patterns, Docker containerization, and CI/CD pipelines.',
 };
 
 export const workItems: WorkItem[] = [
@@ -67,31 +67,46 @@ export const workItems: WorkItem[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
-    category: 'Languages & Frameworks',
+    category: 'Backend & Database Development',
     description:
-      'Core languages and UI frameworks used across coursework and projects.',
+      'Building RESTful APIs, relational database schemas, and full CRUD server-side applications.',
     items: [
-      'HTML5',
-      'CSS3',
-      'JavaScript (ES6+)',
-      'TypeScript',
-      'React',
+      'Python',
+      'Django',
+      'REST APIs',
+      'ORM',
       'Ruby on Rails',
-      'SQL',
+      'PHP',
+      'PostgreSQL',
+      'MySQL',
     ],
   },
   {
-    category: 'Tools & DevOps',
+    category: 'Frontend Development & Version Control',
     description:
-      'Testing, linting, containerization, and CI/CD tools for reliable delivery.',
+      'Creating responsive, accessible user interfaces and managing clean Git workflows via the Linux terminal.',
+    items: [
+      'React',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'HTML5',
+      'CSS3',
+      'Responsive Web Design',
+      'Git & GitHub',
+    ],
+  },
+  {
+    category: 'Tools, Testing & DevOps',
+    description:
+      'Containerization, component documentation, automated code quality checks, and OOP architecture.',
     items: [
       'Docker',
       'Storybook',
-      'Git & GitHub Actions',
-      'ESLint',
-      'Prettier',
+      'GitHub Actions (CI/CD)',
+      'ESLint & Prettier',
       'Husky',
       'Jest',
+      'OOP & Design Patterns',
     ],
   },
 ];
