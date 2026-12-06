@@ -34,16 +34,26 @@ export const basicInfo = {
 export const workItems: WorkItem[] = [
   {
     id: 1,
-    title: 'Web Development 1 Portfolio & Layouts (Assignments 1–7)',
-    course: 'WEBD-1009',
+    title: 'BreweryApp (Rails Data & API Explorer)',
+    course: 'WEBD-3011',
     description:
-      'Built responsive multi-page websites, semantic HTML5 structures, CSS Grid/Flexbox layouts, and interactive client-side JavaScript features across seven progressive assignments.',
-    image: 'https://via.placeholder.com/600x340?text=WEBD-1009+Web+Dev+1',
-    link: 'https://drive.google.com/drive/folders/1ZLG9kitfxto0L8a5uUxcozWafPwMv-kb',
-    techList: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
+      'Ruby on Rails web application that imports and integrates brewery data into relational ActiveRecord models with search, filtering, and association views.',
+    image: 'https://via.placeholder.com/600x340?text=BreweryApp+(WEBD-3011)',
+    link: 'https://github.com/tmahey/BreweryApp',
+    techList: ['Ruby on Rails', 'ActiveRecord', 'SQLite / SQL', 'Bootstrap'],
   },
   {
     id: 2,
+    title: 'Peg City Coffee Roasters (E-Commerce Store)',
+    course: 'WEBD-3011',
+    description:
+      'Full-stack Ruby on Rails e-commerce store featuring product categories, keyword search, session shopping cart, provincial tax calculation, and admin product management.',
+    image: 'https://via.placeholder.com/600x340?text=Peg+City+Coffee+Roasters',
+    link: 'https://github.com/tmahey/peg_city_coffee_roasters',
+    techList: ['Ruby on Rails', 'ActiveAdmin', 'Devise / Auth', 'E-Commerce'],
+  },
+  {
+    id: 3,
     title: 'UI Garden Component Library & Build Pipeline',
     course: 'WEBD-3012',
     description:
@@ -52,27 +62,6 @@ export const workItems: WorkItem[] = [
       'https://via.placeholder.com/600x340?text=WEBD-3012+Component+Library',
     link: 'https://github.com/tmahey/mahey_tanuj_ui_garden_build_checks',
     techList: ['React', 'TypeScript', 'Storybook', 'Docker', 'GitHub Actions'],
-  },
-  {
-    id: 3,
-    title: 'Blog CMS & Session Authentication',
-    course: 'WEBD-2013',
-    description:
-      'Developed server-side web applications featuring CRUD blog functionality, cookies, and session-based authentication.',
-    image:
-      'https://via.placeholder.com/600x340?text=WEBD-2013+Blog+%26+Sessions',
-    link: 'https://drive.google.com/drive/folders/1ZLG9kitfxto0L8a5uUxcozWafPwMv-kb',
-    techList: ['PHP', 'SQL', 'Cookies & Sessions', 'CRUD'],
-  },
-  {
-    id: 4,
-    title: 'OO Design Patterns & Service Desk Case Study',
-    course: 'WEBD-2011 / WEBD-2012',
-    description:
-      'Applied the Single Responsibility Principle, Singleton Pattern, and layered/microservice architectures alongside formal functional and non-functional requirements.',
-    image: 'https://via.placeholder.com/600x340?text=WEBD-2011+%26+2012+Design',
-    link: 'https://drive.google.com/drive/folders/1ZLG9kitfxto0L8a5uUxcozWafPwMv-kb',
-    techList: ['UML', 'Design Patterns', 'Agile User Stories', 'System Design'],
   },
 ];
 

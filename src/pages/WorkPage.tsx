@@ -23,11 +23,12 @@ const FilterBar = styled.div`
 
 const Grid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 1.5rem;
 `;
 
 const ProjectWrapper = styled.article`
+  box-sizing: border-box;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
   padding: 1rem;
@@ -47,9 +48,7 @@ export const WorkPage: React.FC = () => {
 
   const courseOptions = [
     { value: 'ALL', label: 'All Courses' },
-    { value: 'WEBD-1009', label: 'WEBD-1009 (Web Dev 1)' },
-    { value: 'WEBD-2011 / WEBD-2012', label: 'WEBD-2011 / 2012 (Design)' },
-    { value: 'WEBD-2013', label: 'WEBD-2013 (Web Dev 2)' },
+    { value: 'WEBD-3011', label: 'WEBD-3011 (Full Stack Rails)' },
     { value: 'WEBD-3012', label: 'WEBD-3012 (Build & Testing)' },
   ];
 

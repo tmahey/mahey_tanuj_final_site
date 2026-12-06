@@ -14,7 +14,8 @@ const StyledCard = styled.div<{ disabled?: boolean; backgroundColor?: string }>`
   color: ${(props) => (props.disabled ? '#777777' : '#222222')};
   cursor: ${(props) => (props.disabled ? 'not-allowed' : 'default')};
   opacity: ${(props) => (props.disabled ? 0.6 : 1)};
-  width: 320px;
+  width: 100%;
+  box-sizing: border-box;
 
   h3 {
     margin: 0 0 10px 0;
