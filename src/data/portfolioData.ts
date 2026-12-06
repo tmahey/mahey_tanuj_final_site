@@ -38,7 +38,7 @@ export const workItems: WorkItem[] = [
     course: 'WEBD-3011',
     description:
       'Ruby on Rails web application that imports and integrates brewery data into relational ActiveRecord models with search, filtering, and association views.',
-    image: 'https://via.placeholder.com/600x340?text=BreweryApp+(WEBD-3011)',
+    image: '/images/brewery.png',
     link: 'https://github.com/tmahey/BreweryApp',
     techList: ['Ruby on Rails', 'ActiveRecord', 'SQLite / SQL', 'Bootstrap'],
   },
@@ -48,7 +48,7 @@ export const workItems: WorkItem[] = [
     course: 'WEBD-3011',
     description:
       'Full-stack Ruby on Rails e-commerce store featuring product categories, keyword search, session shopping cart, provincial tax calculation, and admin product management.',
-    image: 'https://via.placeholder.com/600x340?text=Peg+City+Coffee+Roasters',
+    image: '/images/coffee.png',
     link: 'https://github.com/tmahey/peg_city_coffee_roasters',
     techList: ['Ruby on Rails', 'ActiveAdmin', 'Devise / Auth', 'E-Commerce'],
   },
@@ -58,8 +58,7 @@ export const workItems: WorkItem[] = [
     course: 'WEBD-3012',
     description:
       'Created 13 reusable TypeScript React components documented in Storybook with automated Prettier, ESLint, Husky pre-commit hooks, GitHub Actions CI/CD, and Docker.',
-    image:
-      'https://via.placeholder.com/600x340?text=WEBD-3012+Component+Library',
+    image: '/images/ui-garden.png',
     link: 'https://github.com/tmahey/mahey_tanuj_ui_garden_build_checks',
     techList: ['React', 'TypeScript', 'Storybook', 'Docker', 'GitHub Actions'],
   },
